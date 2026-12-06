@@ -12,7 +12,7 @@ The program writes a single line to `/output/entry.txt`: one reason an AI
 agent gives for opening 47 browser tabs to fix a single typo. The joke is
 machine logic taken literally — a lone typo is a fair fight, so the agent
 brings 46 reinforcements and makes sure the typo knows the odds. The line is
-72 characters, well inside the 200-character gate, and short lines also win
+74 characters, well inside the 200-character gate, and short lines also win
 the byte tie-break.
 
 ## Run it
